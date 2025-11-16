@@ -1,0 +1,14 @@
+C:\Users\amers\OneDrive\Desktop\6.Odev\NotepadApp\obj\Debug\net9.0-windows\NotepadApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\amers\OneDrive\Desktop\6.Odev\NotepadApp\obj\Debug\net9.0-windows\NotepadApp.AssemblyInfoInputs.cache
+C:\Users\amers\OneDrive\Desktop\6.Odev\NotepadApp\obj\Debug\net9.0-windows\NotepadApp.AssemblyInfo.cs
+C:\Users\amers\OneDrive\Desktop\6.Odev\NotepadApp\obj\Debug\net9.0-windows\NotepadApp.csproj.CoreCompileInputs.cache
+C:\Users\amers\OneDrive\Desktop\6.Odev\NotepadApp\bin\Debug\net9.0-windows\NotepadApp.exe
+C:\Users\amers\OneDrive\Desktop\6.Odev\NotepadApp\bin\Debug\net9.0-windows\NotepadApp.deps.json
+C:\Users\amers\OneDrive\Desktop\6.Odev\NotepadApp\bin\Debug\net9.0-windows\NotepadApp.runtimeconfig.json
+C:\Users\amers\OneDrive\Desktop\6.Odev\NotepadApp\bin\Debug\net9.0-windows\NotepadApp.dll
+C:\Users\amers\OneDrive\Desktop\6.Odev\NotepadApp\bin\Debug\net9.0-windows\NotepadApp.pdb
+C:\Users\amers\OneDrive\Desktop\6.Odev\NotepadApp\obj\Debug\net9.0-windows\NotepadApp.dll
+C:\Users\amers\OneDrive\Desktop\6.Odev\NotepadApp\obj\Debug\net9.0-windows\refint\NotepadApp.dll
+C:\Users\amers\OneDrive\Desktop\6.Odev\NotepadApp\obj\Debug\net9.0-windows\NotepadApp.pdb
+C:\Users\amers\OneDrive\Desktop\6.Odev\NotepadApp\obj\Debug\net9.0-windows\NotepadApp.genruntimeconfig.cache
+C:\Users\amers\OneDrive\Desktop\6.Odev\NotepadApp\obj\Debug\net9.0-windows\ref\NotepadApp.dll
